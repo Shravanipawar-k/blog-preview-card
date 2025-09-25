@@ -61,6 +61,11 @@ height: auto;
     font-weight: bold;
 }
 
+.course-card__title:hover {
+    color: #F4D04E;
+    cursor: pointer;
+}
+
 .course-card__description {
     color: #6b6b6b;
     font-size: 16px;
