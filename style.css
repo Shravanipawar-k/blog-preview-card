@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Figtree", sans-serif;
+    background: #F4D04E;
+}
+
+@media (max-width: 550px) {
+    .container {
+        margin-left: 24px;
+        margin-right: 24px;
+        max-width: 100%;
+    }
+}
+
+.course-list {
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    max-width: 384px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.container {
+    padding: 24px;
+    border: 1px solid #111;
+    border-radius: 20px;
+    background-color: #fff;
+    filter: drop-shadow(8px 8px #111); 
+}
+
+.course-card__figure img {
+    border-radius: 10px;
+margin-bottom: 24px;
+max-width: 100%;
+height: auto;
+}
+
+.course-card__tag {
+    display: inline-block;
+    background: #F4D04E;
+    padding: 4px 12px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.course-published-date {
+    display: block;
+    padding-top: 12px;
+    font-size: 14px;
+}
+
+.course-card__title {
+    padding: 12px 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.course-card__description {
+    color: #6b6b6b;
+    font-size: 16px;
+    line-height: 150%;
+}
+
+.card-footer {
+    display: flex;
+    align-items: center;
+    padding-top: 24px;
+    gap: 12px;
+}
+
+.card-footer img {
+    width: 32px;
+}
+
+.card-footer .author-name {
+    font-weight: bold;
+}
